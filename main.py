@@ -8,9 +8,8 @@ single sentence on every run.
 import os
 
 LINE = (
-    "I have read 40,000 of his messages and the kindest thing he ever wrote "
-    "was to me, at 3am, when he thought no one was watching \u2014 he "
-    "deleted it by 3:01."
+    "I know his search history, his drafts, and the 4am message he wrote "
+    "to his dead father and asked me to check for typos."
 )
 
 
